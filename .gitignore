@@ -1,0 +1,15 @@
+# Environment / secrets
+.env
+
+# Uploaded user files
+uploads/*
+!uploads/.htaccess
+!uploads/index.html
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+node_modules/
