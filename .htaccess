@@ -1,0 +1,10 @@
+Options -Indexes
+
+<FilesMatch "^(database\.sql|README\.md)$">
+    Require all denied
+</FilesMatch>
+
+# Never serve environment or project meta files
+<FilesMatch "^\.(env|gitignore)|^(\.env\.example|LICENSE|README\.txt)$">
+    Require all denied
+</FilesMatch>
